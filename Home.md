@@ -10,4 +10,4 @@ The CLI is;
 
 ## Futures, maybe
 
-This needs to return the count as a response parameter and needs to be part of a suit, the next version needs to output a list of addresses for each  match and maybe there should be a prompt for the reference files.
+I must develop an elements in constituency report, other improvements would include a return of the count as a response parameter and needs to be part of a suit, the next version needs to output a list of addresses for each  match and maybe there should be a prompt for the reference files.
